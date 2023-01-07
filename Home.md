@@ -1,8 +1,8 @@
 # Welcome to the VBA-RFP-Tools wiki!
 
 ### Protocol Synopsis Recommendation Tool
-* [Code](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/V2.1a%20Keyword%20Search%20and%20Recommendation%20(Module%201%20-%20VBA%20Project))
-* [Code](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/V2.1b%20Highlight%20Found%20Keywords%20(Module%202%20-%20VBA%20Project)
+* [Word VBA Code](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/V2.1a%20Keyword%20Search%20and%20Recommendation%20(Module%201%20-%20VBA%20Project))
+* [Word VBA Code](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/V2.1b%20Highlight%20Found%20Keywords%20(Module%202%20-%20VBA%20Project))
 * [Notes](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/Recommendation%20Breakdown)
 
 ### RFP Email Generator
