@@ -12,7 +12,7 @@
 * [Excel VBA Code](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/V1%20Proposals%20Review%20Email%20(Module%207%20-%20VBA%20Project))
 * [Excel VBA Code](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/V1%20Team%20Review%20Email%20(Module%208%20-%20VBA%20Project))
 
-### Bid Review Email Generator)
+### Bid Review Email Generator
 * [Excel VBA Code](https://github.com/bsharphd/VBA_RFP_Tools_Code/blob/main/V1%20Bid%20Review%20Summary%20Email%20(Module%205%20-%20VBA%20Project))
 
 ### Approval Email Generator
